@@ -205,7 +205,7 @@ function NetworkDiagram() {
         </div>
 
         <div className="pnv-network-caption">
-          <FontAwesomeIcon icon={faCircle} className="green"/>One connected view
+          <FontAwesomeIcon icon={faCircle} className="green"/>Serkayon
         </div>
       </div>
     </div>
